@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="design.css" />
+  <link rel="stylesheet" href="mediaqueries.css" />
+  <title>JUNO PHAN - PORTFOLIO</title>
+
+  <!-- EITHER: add defer so it runs after DOM is parsed -->
+  <script src="interact.js" defer></script>
+</head>
+
+    <body>
+      
+        <!--Navigation bar-->
+        <nav id = "navigate">
+           <div class = "name"><b><h2>JUNO PHAN</h2></b></div>
+            <div>
+                <ul class = "navlinks">
+                  <li><a href="#About">About</a></li>
+                  <li><a href="#TECHNOLOGY">Technology</a></li>
+                  <li><a href="#Skills">Feature</a></li>
+                  <li><a href="#Projects">How I built</a></li>
+                  <li><a href="#Community">Limitation</a></li>
+                  <li><a href="#Contact">Visit Website</a></li>
+                </ul>
+            </div>
+    
+        </nav>
+
+        <section class = "profile">
+            <div class="piccontainer">
+                <img src="ava1.jpg" alt="Juno" class = "ava">
+            </div> <br><br><br><br>
+            
+            <div class = "section_text">
+                <p class = "sec1_text">Hello, My name is Juno Phan (Khanh Phan) </p>
+                <p class = "sec1_text"> I'm a</p>
+              
+                <p class="sec2_text">Computer Science and Mathematics Undergraduate</p>
+                <div class="button_containers">
+                    <button class ="btn btn-color-1" onclick="window.open('Juno Resume _ Fall 2025.pdf')">Download CV</button>
+                    <button class ="btn btn-color-2" onclick="window.open('Phan_Khanh_0484375_9_4_2025.pdf')">My Transcript</button>
+                    <button class ="btn btn-color-2" onclick="window.open('https://github.com/KhanhPhantxwes/Spotify-Music-Analytics-Recommendation-Web-App.git')">Source code</button>
+                    
+                </div>
+    
+                <div id = "social_containers">
+                    <img src="linkedin.png" alt="my linkedin" class = "icon" onclick="location.href = 'https://www.linkedin.com/in/khanh-phan-4a576521a/'">
+                    <img src="github.png" alt="my github" class = "icon" onclick="location.href = 'https://github.com/KhanhPhantxwes'">
+
+                </div>
+            </div>
+        </section>
+        
+        <section id = "About" >
+            <div><h3><b>PROJECT INTRODUCTION </b></h3></div>
+            <div><h3><b>MUSIC RECOMMENDATION SYSTEM BASED ON SPOTIFY ACCOUNT </b></h3></div>
+
+            <br>
+            <p>This web application is an intelligent music-recommendation platform that analyzes the semantic meaning and emotional tone of song lyrics to understand each user’s unique playlist “vibe.” By integrating Spotify authentication, the app imports a user’s playlists, retrieves lyrics through Genius, and transforms each song into a high-dimensional lyric-embedding vector that captures mood and thematic content across multiple languages.
+</p>
+            <br>
+            <p> It then computes playlist-level mood profiles, detects dominant emotional themes, and recommends new music by comparing these vectors to a dynamic candidate pool, including the Billboard Hot 100 chart. The system stores embeddings, lyrics, and metadata in a structured SQL database, enabling fast similarity search and mood classification. Overall, the app delivers highly personalized, mood-aware song recommendations based entirely on lyrical meaning rather than genre, popularity, or audio features.
+</p><br>
+        </p><br>
+
+ 
+        <div class="clearfix"></div><br>
+        </section>
+        
+        
+
+        <section id = "TECHNOLOGY">
+
+            <div style="color: rgb(226, 0, 116);"><h3><b>TECHNOLOGY</b></h3></div>
+            <br>
+
+            <ul>
+                <li>Frontend: HTML + CSS</li>
+                <li>Backend: Python (Flask Framework)</li>
+                <li>Relational Database: SQLAlchemy</li>
+                <li>Tables: User, Playlist, Song, Artist, Billboard_entry2, Song_point, Artist_Song, Playlist_Song </li>
+                <br>
+                <img src="Database.png" width="800" height="500" alt="database">
+            </ul>
+            
+        </section>
+
+        <section id = "Skills">
+            <div style="color: rgb(226, 0, 116);"><h3>HOW TO USE</h3></div>
+                <br>
+
+            <div class = "video 1">
+
+                <p>User can log in via their Spotify account:</p>
+                <br>
+                <video width="600" controls>
+                <source src="Login via Spotify.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video> </div> 
+
+            <div class = "video 2">
+
+                <p>Homepage will show all the Spotify playlists created by User. When User goes to a playlist view, They can see their mood board analysis as well as Top 30 Songs with similar playlist vibe will be recommended.</p>
+                <br>
+                <video width="600" controls>
+                <source src="Projects.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video> </div> 
+            
+            
+        </section>
+
+        <section id = "Projects">
+            <div style="color: rgb(226, 0, 116);" ><h3>HOW I BUILT</h3></div>   
+            <br>        
+            <div>
+
+                <p><b>After User logged in via Spotify, then all the song they are currently having will be retrieved and analyzed for the recommendation System. Below is how I build the system:  </b></a></p>
+                <br>
+                <img src="Lyric_process.png" width="800" height="500" alt="Lyric_process">
+                <img src="Approach.png" width="800" height="500" alt="Approach">
+                <img src="cosine.png"  width="800" height="500" alt="Cosine">
+
+                </div>
+                
+                
+        </section>
+        
+        <section id = "Community">
+            <div style="color: rgb(226, 0, 116);"><h3>LIMITATION</h3></div>   
+            <br>   
+            <ul>
+                <li>Some APIs used to retrieve song’s feature is depreciated</li>
+                <li>In development mode, only 25 Spotify users are allowesd</li>
+                
+            </ul>
+        </section>
+
+        <section id = "Contact">
+            
+            
+                <div class = "modal_container" id ="modal_container" >
+                    
+                    <div class = "modal">
+                        <h3> This is my Contact Information </h3><br>
+                    
+                        <img src="outlook1.webp" alt = "my outlook" class="icon"><br>
+                        <br><p class="outlook">
+                            nkphan@txwes.edu
+                          </p>
+                          <br>
+                        <img src="gmail.webp" alt = "my gmail" class="icon"><br>
+                        <br><p class="gmail">
+                            phanngankhanhpct@gmail.com
+                          </p> <br>
+                        <img src="phone3.png" alt = "my number" class="icon"><br>
+                        <br><p class="contact number">
+                            516-946-6150
+                          </p> <br>
+
+                          <p>&copy; 2025 Juno Phan. All rights reserved.</p>
+
+                     
+                    </div>
+                </div>
+        </section>
+        
+        <script src="interact.js"></script>
+    </body>
+</html>
